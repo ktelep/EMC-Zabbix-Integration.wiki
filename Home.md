@@ -1,3 +1,3 @@
 Welcome to the EMC-Zabbix-Integration wiki!
 
-[[New Page]]
+[[Hardware Health Validation]]
